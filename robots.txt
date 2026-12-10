@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.xn--zahrada-ije-lrc.cz/sitemap.xml
